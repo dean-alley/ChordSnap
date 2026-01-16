@@ -2,20 +2,32 @@
 
 A mobile app that listens to audio, identifies songs, and displays chord progressions in real-time.
 
+## 🆓 Works 100% Free!
+
+**ChordSnap's core features work completely free** without any paid APIs:
+
+✅ **Chord Detection** - Identify chord progressions
+✅ **Key Detection** - Find the musical key
+✅ **BPM Analysis** - Detect tempo
+✅ **Real-time Analysis** - Instant results
+
+🎵 **Song Identification is Optional** - The app works great without it! See [FREE_ALTERNATIVES.md](FREE_ALTERNATIVES.md) for details.
+
 ## 🎯 Product Overview
 
-ChordSnap records a 10-second audio clip, identifies the song using ACRCloud, and analyzes the musical structure using Essentia to display:
-- Song name and artist
-- Musical key
-- Chord progression timeline
-- BPM (optional)
+ChordSnap records a 10-second audio clip and analyzes the musical structure using Essentia to display:
+- **Musical key** (e.g., C Major, A Minor)
+- **Chord progression timeline** (e.g., C - G - Am - F)
+- **BPM** (Beats Per Minute)
+- **Song name and artist** (optional - requires ACRCloud or free alternatives)
 
 ## ✨ Core Features
 
 1. **Audio Capture** - Records ~10 seconds of audio with automatic gain control
-2. **Song Identification** - Uses ACRCloud API for accurate music recognition
-3. **Chord & Key Detection** - Analyzes audio using Essentia for chord progressions and key detection
-4. **Results Display** - Clean UI showing song metadata, key, and chord timeline
+2. **Chord & Key Detection** - Analyzes audio using Essentia (100% free, no API required)
+3. **BPM Detection** - Automatic tempo detection
+4. **Song Identification** (Optional) - Use ACRCloud, AudD, or skip it entirely
+5. **Results Display** - Clean UI showing musical analysis and optional song metadata
 
 ## 🏗️ System Architecture
 

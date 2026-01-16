@@ -48,8 +48,10 @@ class ACRCloudService:
         Returns:
             SongMetadata object if successful, None otherwise
         """
+        # Skip song identification if credentials not configured
         if not self.access_key or not self.access_secret:
-            raise ValueError("ACRCloud credentials not configured")
+            print("ACRCloud credentials not configured - skipping song identification")
+            return None
 
         timestamp = str(int(time.time()))
         signature = self._generate_signature(

@@ -10,9 +10,13 @@ Before you begin, ensure you have the following installed:
 - **Python** 3.9+ ([Download](https://www.python.org/downloads/))
 - **Git** ([Download](https://git-scm.com/downloads))
 - **Expo CLI** (install with `npm install -g expo-cli`)
-- **ACRCloud Account** ([Sign up](https://www.acrcloud.com/))
 
-### Optional
+### Optional (for song identification only)
+- **ACRCloud Account** ([Sign up](https://www.acrcloud.com/)) - **Paid after trial**
+- **OR AudD Account** ([Sign up](https://audd.io/)) - **200 free/day**
+- **OR Skip song ID** - App works great without it! See [FREE_ALTERNATIVES.md](FREE_ALTERNATIVES.md)
+
+### Optional (for development)
 - **Docker** ([Download](https://www.docker.com/get-started)) - For containerized deployment
 - **Android Studio** or **Xcode** - For mobile development
 
@@ -63,15 +67,29 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Edit `.env` file with your ACRCloud credentials:
+**🆓 For FREE usage (no song identification):**
+
+Just use the default `.env` file - no changes needed! ACRCloud is already commented out.
+
+**🎵 For song identification (optional):**
+
+See [FREE_ALTERNATIVES.md](FREE_ALTERNATIVES.md) for options:
+- **AudD** - 200 free API calls/day
+- **ACRCloud** - Paid after trial
+
+Edit `.env` file to enable song identification:
 
 ```env
+# Option 1: ACRCloud (paid after trial)
 ACRCLOUD_ACCESS_KEY=your_access_key_here
 ACRCLOUD_ACCESS_SECRET=your_access_secret_here
 ACRCLOUD_HOST=identify-us-west-2.acrcloud.com
+
+# Option 2: AudD (200 free/day)
+AUDD_API_TOKEN=your_audd_token_here
 ```
 
-#### Getting ACRCloud Credentials:
+#### Getting ACRCloud Credentials (Optional):
 
 1. Sign up at [ACRCloud](https://www.acrcloud.com/)
 2. Create a new project (Audio & Video Recognition)
